@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+assets/audio/sfx/
+assets/audio/music/
+projects/*/renders/
+projects/*/reference/
+*.mp4
+*.mov
+*.webm
+*.wav
+src/out.cues.json

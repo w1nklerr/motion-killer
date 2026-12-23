@@ -1,0 +1,251 @@
+{
+ "sample_rate": 48000,
+ "sfx": {
+  "ui_click": {
+   "file": "assets/audio/sfx/ui_click.wav",
+   "seconds": 0.06
+  },
+  "ui_tap_soft": {
+   "file": "assets/audio/sfx/ui_tap_soft.wav",
+   "seconds": 0.08
+  },
+  "ui_hover": {
+   "file": "assets/audio/sfx/ui_hover.wav",
+   "seconds": 0.12
+  },
+  "ui_toggle": {
+   "file": "assets/audio/sfx/ui_toggle.wav",
+   "seconds": 0.06
+  },
+  "ui_typing": {
+   "file": "assets/audio/sfx/ui_typing.wav",
+   "seconds": 1.2
+  },
+  "ui_error": {
+   "file": "assets/audio/sfx/ui_error.wav",
+   "seconds": 0.87
+  },
+  "notification_pop": {
+   "file": "assets/audio/sfx/notification_pop.wav",
+   "seconds": 0.25
+  },
+  "success": {
+   "file": "assets/audio/sfx/success.wav",
+   "seconds": 1.86
+  },
+  "complete_chime": {
+   "file": "assets/audio/sfx/complete_chime.wav",
+   "seconds": 3.82
+  },
+  "data_blip": {
+   "file": "assets/audio/sfx/data_blip.wav",
+   "seconds": 0.09
+  },
+  "counter_roll": {
+   "file": "assets/audio/sfx/counter_roll.wav",
+   "seconds": 1.25
+  },
+  "whoosh_short": {
+   "file": "assets/audio/sfx/whoosh_short.wav",
+   "seconds": 0.45
+  },
+  "whoosh_long": {
+   "file": "assets/audio/sfx/whoosh_long.wav",
+   "seconds": 1.2
+  },
+  "whoosh_reverse": {
+   "file": "assets/audio/sfx/whoosh_reverse.wav",
+   "seconds": 0.9
+  },
+  "transition_swish": {
+   "file": "assets/audio/sfx/transition_swish.wav",
+   "seconds": 0.3
+  },
+  "riser": {
+   "file": "assets/audio/sfx/riser.wav",
+   "seconds": 4.4
+  },
+  "cinematic_hit": {
+   "file": "assets/audio/sfx/cinematic_hit.wav",
+   "seconds": 4.56
+  },
+  "boom_sub": {
+   "file": "assets/audio/sfx/boom_sub.wav",
+   "seconds": 2.0
+  },
+  "glitch": {
+   "file": "assets/audio/sfx/glitch.wav",
+   "seconds": 0.5
+  },
+  "logo_sting": {
+   "file": "assets/audio/sfx/logo_sting.wav",
+   "seconds": 4.56
+  },
+  "camera_shutter": {
+   "file": "assets/audio/sfx/camera_shutter.wav",
+   "seconds": 0.25
+  },
+  "electronic_pulse": {
+   "file": "assets/audio/sfx/electronic_pulse.wav",
+   "seconds": 1.24
+  },
+  "scan_beam": {
+   "file": "assets/audio/sfx/scan_beam.wav",
+   "seconds": 1.5
+  },
+  "power_up": {
+   "file": "assets/audio/sfx/power_up.wav",
+   "seconds": 2.16
+  },
+  "power_down": {
+   "file": "assets/audio/sfx/power_down.wav",
+   "seconds": 2.16
+  },
+  "particle_sparkle": {
+   "file": "assets/audio/sfx/particle_sparkle.wav",
+   "seconds": 2.58
+  },
+  "particle_burst": {
+   "file": "assets/audio/sfx/particle_burst.wav",
+   "seconds": 1.98
+  },
+  "heartbeat": {
+   "file": "assets/audio/sfx/heartbeat.wav",
+   "seconds": 1.0
+  },
+  "tick_clock": {
+   "file": "assets/audio/sfx/tick_clock.wav",
+   "seconds": 0.05
+  },
+  "mech_clank": {
+   "file": "assets/audio/sfx/mech_clank.wav",
+   "seconds": 1.44
+  },
+  "mech_snap": {
+   "file": "assets/audio/sfx/mech_snap.wav",
+   "seconds": 0.15
+  },
+  "mech_ratchet": {
+   "file": "assets/audio/sfx/mech_ratchet.wav",
+   "seconds": 0.8
+  },
+  "servo_motor": {
+   "file": "assets/audio/sfx/servo_motor.wav",
+   "seconds": 1.2
+  },
+  "metal_slide": {
+   "file": "assets/audio/sfx/metal_slide.wav",
+   "seconds": 0.9
+  },
+  "assembly_lock": {
+   "file": "assets/audio/sfx/assembly_lock.wav",
+   "seconds": 0.8
+  },
+  "footstep_single": {
+   "file": "assets/audio/sfx/footstep_single.wav",
+   "seconds": 0.22
+  },
+  "footstep_soft": {
+   "file": "assets/audio/sfx/footstep_soft.wav",
+   "seconds": 0.22
+  },
+  "footsteps_walk": {
+   "file": "assets/audio/sfx/footsteps_walk.wav",
+   "seconds": 2.4
+  },
+  "footsteps_run": {
+   "file": "assets/audio/sfx/footsteps_run.wav",
+   "seconds": 1.8
+  },
+  "jump": {
+   "file": "assets/audio/sfx/jump.wav",
+   "seconds": 0.35
+  },
+  "land": {
+   "file": "assets/audio/sfx/land.wav",
+   "seconds": 0.5
+  },
+  "wind_loop": {
+   "file": "assets/audio/sfx/wind_loop.wav",
+   "seconds": 8.0
+  },
+  "aircraft_ambience": {
+   "file": "assets/audio/sfx/aircraft_ambience.wav",
+   "seconds": 8.0
+  },
+  "parachute_open": {
+   "file": "assets/audio/sfx/parachute_open.wav",
+   "seconds": 1.96
+  },
+  "parachute_flutter": {
+   "file": "assets/audio/sfx/parachute_flutter.wav",
+   "seconds": 4.0
+  },
+  "water_drop": {
+   "file": "assets/audio/sfx/water_drop.wav",
+   "seconds": 1.26
+  },
+  "domino_tick": {
+   "file": "assets/audio/sfx/domino_tick.wav",
+   "seconds": 0.12
+  },
+  "domino_clack": {
+   "file": "assets/audio/sfx/domino_clack.wav",
+   "seconds": 0.7
+  },
+  "impact_heavy": {
+   "file": "assets/audio/sfx/impact_heavy.wav",
+   "seconds": 1.96
+  },
+  "gas_release": {
+   "file": "assets/audio/sfx/gas_release.wav",
+   "seconds": 1.314
+  },
+  "gas_release_long": {
+   "file": "assets/audio/sfx/gas_release_long.wav",
+   "seconds": 2.108
+  },
+  "gas_squeak": {
+   "file": "assets/audio/sfx/gas_squeak.wav",
+   "seconds": 0.42
+  },
+  "metro_rumble": {
+   "file": "assets/audio/sfx/metro_rumble.wav",
+   "seconds": 8.0
+  },
+  "door_chime": {
+   "file": "assets/audio/sfx/door_chime.wav",
+   "seconds": 2.06
+  },
+  "door_pneumatic": {
+   "file": "assets/audio/sfx/door_pneumatic.wav",
+   "seconds": 1.84
+  },
+  "sensor_ping": {
+   "file": "assets/audio/sfx/sensor_ping.wav",
+   "seconds": 0.98
+  }
+ },
+ "music": {
+  "ambient_pad_calm": {
+   "file": "assets/audio/music/ambient_pad_calm.flac",
+   "bpm": 70,
+   "loopable": true
+  },
+  "tech_pulse_120": {
+   "file": "assets/audio/music/tech_pulse_120.flac",
+   "bpm": 120,
+   "loopable": true
+  },
+  "cinematic_drone": {
+   "file": "assets/audio/music/cinematic_drone.flac",
+   "bpm": 60,
+   "loopable": true
+  },
+  "uplifting_corporate_100": {
+   "file": "assets/audio/music/uplifting_corporate_100.flac",
+   "bpm": 100,
+   "loopable": true
+  }
+ }
+}

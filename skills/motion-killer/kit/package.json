@@ -1,0 +1,25 @@
+{
+  "name": "motion-killer-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One prompt to a finished MP4: GSAP, Three.js, Canvas and SVG captured frame by frame, with original sound.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "doctor": "bash scripts/doctor.sh",
+    "sfx": "python3 scripts/gen_sfx.py"
+  },
+  "dependencies": {
+    "@fontsource/bangers": "^5.3.1",
+    "@fontsource/gochi-hand": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/permanent-marker": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "gsap": "^3.15.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0",
+    "vite": "^8.4.4"
+  }
+}
