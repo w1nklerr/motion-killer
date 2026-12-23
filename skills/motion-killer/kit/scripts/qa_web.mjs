@@ -38,7 +38,15 @@ for (let i = 0; i <= samples; i++) {
     const vis = el => { for (let e = el; e && e !== document.body; e = e.parentElement) { const cs = getComputedStyle(e);
       if (cs.display === 'none' || cs.visibility === 'hidden' || parseFloat(cs.opacity) < 0.05) return false; } return true; };
     const texts = [...document.querySelectorAll('body *')].filter(e => [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()) && vis(e));
-    const boxes = texts.map(e => { const rg = document.createRange(); rg.selectNodeContents(e); const b = rg.getBoundingClientRect();
+    // clip each text box by its ancestors' overflow (text scrolled out of a clipped panel is not on screen)
+    const clipOf = e => { let L = -1e9, T = -1e9, R = 1e9, B = 1e9;
+      for (let a = e.parentElement; a && a !== document.body; a = a.parentElement) { const cs = getComputedStyle(a);
+        if (cs.overflow !== 'visible' || cs.overflowX !== 'visible' || cs.overflowY !== 'visible') { const r = a.getBoundingClientRect();
+          L = Math.max(L, r.left); T = Math.max(T, r.top); R = Math.min(R, r.right); B = Math.min(B, r.bottom); } }
+      return { L, T, R, B }; };
+    const boxes = texts.map(e => { const rg = document.createRange(); rg.selectNodeContents(e); const r0 = rg.getBoundingClientRect(), c = clipOf(e);
+      const l = Math.max(r0.left, c.L), t = Math.max(r0.top, c.T), r = Math.min(r0.right, c.R), bt = Math.min(r0.bottom, c.B);
+      const b = r > l && bt > t ? { left: l, top: t, right: r, bottom: bt, width: r - l, height: bt - t } : { left: 0, top: 0, right: 0, bottom: 0, width: 0, height: 0 };
       return { el: e, id: e.id || e.className || e.tagName, text: e.textContent.trim().slice(0, 40), b, font: getComputedStyle(e).fontFamily,
         weight: getComputedStyle(e).fontWeight, size: getComputedStyle(e).fontSize, clipped: e.scrollWidth > e.clientWidth + 1 && getComputedStyle(e).overflow !== 'visible' }; });
     const out = { errors: [], warnings: [], fonts: [] };
